@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import DdlViewer from './DdlViewer'
 
 const statusClass = {
@@ -25,6 +25,15 @@ export default function AuditWorkspace({ analysis, loading, onAnalyzeDependencie
   const [dependencyText, setDependencyText] = useState('')
   const [dependencyError, setDependencyError] = useState('')
   const [rowsExpanded, setRowsExpanded] = useState(false)
+  const keyByColumn = useMemo(() => {
+    const keysByColumn = new Map()
+    analysis.keys.forEach(key => {
+      key.columns.forEach(column => {
+        if (!keysByColumn.has(column)) keysByColumn.set(column, key)
+      })
+    })
+    return keysByColumn
+  }, [analysis.keys])
 
   async function submitDependencies(event) {
     event.preventDefault()
@@ -63,7 +72,7 @@ export default function AuditWorkspace({ analysis, loading, onAnalyzeDependencie
             </thead>
             <tbody className="divide-y divide-slate-700/70 font-mono">
               {analysis.columns.map(column => {
-                const key = analysis.keys.find(item => item.columns.includes(column.name))
+                const key = keyByColumn.get(column.name)
                 return <tr key={column.name}>
                   <td className="break-all px-4 py-3">{column.name}</td>
                   <td className="break-all px-3 py-3 text-sky-300">{column.data_type}</td>
