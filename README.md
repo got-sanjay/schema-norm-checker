@@ -16,18 +16,7 @@ The application has a React/Vite frontend and a FastAPI backend that uses Python
 
 ## Project Structure
 
-```text
-.
-|-- src/                 # Vite entry point and global styles
-|-- frontend/src/        # React application components and API client
-|-- backend/app/         # FastAPI application
-|   |-- controllers/     # HTTP routes
-|   |-- models/          # Pydantic request and response models
-|   `-- services/        # Oracle access and normalization logic
-|-- backend/tests/       # Backend unit tests
-|-- package.json         # Frontend dependencies and build scripts
-`-- backend/requirements.txt
-```
+[![Architecture diagram of got-sanjay/schema-norm-checker](https://gitdiagram.com/got-sanjay/schema-norm-checker/diagram.png)](https://gitdiagram.com/got-sanjay/schema-norm-checker?utm_source=readme&utm_medium=picture)
 
 ## Prerequisites
 
