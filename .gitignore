@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python virtual environments and caches
+venv/
+.venv/
+env/
+.env/
+RDNORMVENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+coverage.xml
+htmlcov/
+
+# JavaScript build and tooling output
+dist/
+build/
+.vite/
+.cache/
+.parcel-cache/
+coverage/
+*.tsbuildinfo
+vite.config.*.timestamp-*
+
+# Logs and temporary files
+logs/
+*.log
+*-debug.log*
+.tmp-*
+tmp/
+temp/
+.claude-replay.*
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Platform-managed workspace state
+/.plugins/
+/.opencode-skills/
+.figma/
+/.figma/design-context/
+
+AGENTS.md
+CLAUDE.md
+
+.mise.toml
+
+pnpm-lock.yaml

@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body { background: #0f172a; color-scheme: dark; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; }
+}
+
+.workspace {
+  background-image: radial-gradient(ellipse at 50% 0%, #38bdf810, transparent 65%), linear-gradient(#94a3b80b 1px, transparent 1px), linear-gradient(90deg, #94a3b80b 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px;
+  background-position: center top;
+}

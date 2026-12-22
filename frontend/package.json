@@ -1,0 +1,15 @@
+{
+  "name": "norma-sql-analyzer-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite .. --config ../vite.config.ts",
+    "build": "vite build .. --config ../vite.config.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
